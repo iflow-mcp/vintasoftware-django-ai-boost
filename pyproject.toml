@@ -1,5 +1,5 @@
 [project]
-name = "django-ai-boost"
+name = "iflow-mcp_vintasoftware-django-ai-boost"
 version = "0.6.0"
 description = "A Model Context Protocol (MCP) server for Django applications, inspired by Laravel Boost"
 readme = "README.md"
@@ -19,6 +19,9 @@ name = "io.github.vintasoftware/django-ai-boost"
 
 [project.scripts]
 django-ai-boost = "django_ai_boost:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/django_ai_boost"]
 
 [build-system]
 requires = ["hatchling"]
